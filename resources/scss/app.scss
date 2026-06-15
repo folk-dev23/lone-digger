@@ -1,0 +1,50 @@
+@import "bootstrap/scss/bootstrap";
+
+:root {
+  color-scheme: dark;
+  --ld-bg: #07070a;
+  --ld-panel: #12121a;
+  --ld-panel-2: #1b1724;
+  --ld-border: #2b2638;
+  --ld-text: #f5f1ff;
+  --ld-muted: #aaa2ba;
+  --ld-purple: #7c3aed;
+  --ld-hot: #f43f5e;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 0%, rgba(124, 58, 237, .25), transparent 32%), var(--ld-bg);
+  color: var(--ld-text);
+}
+
+a { color: #c4b5fd; }
+.navbar, .ld-panel, .card, .table { background: rgba(18, 18, 26, .92); color: var(--ld-text); border-color: var(--ld-border); }
+.card { border-radius: 8px; }
+.text-muted, .ld-muted { color: var(--ld-muted) !important; }
+.btn-primary { --bs-btn-bg: var(--ld-purple); --bs-btn-border-color: var(--ld-purple); }
+.btn-outline-light { --bs-btn-border-color: #4b435f; }
+.form-control, .form-select {
+  background-color: #101018;
+  border-color: var(--ld-border);
+  color: var(--ld-text);
+}
+.form-control:focus, .form-select:focus {
+  background-color: #141421;
+  color: var(--ld-text);
+  border-color: #8b5cf6;
+  box-shadow: 0 0 0 .25rem rgba(124, 58, 237, .25);
+}
+.event-cover {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: linear-gradient(135deg, #181824, #311a4c);
+}
+.hero {
+  min-height: 520px;
+  display: grid;
+  align-items: end;
+  background: linear-gradient(180deg, rgba(7,7,10,.2), rgba(7,7,10,.95)), url('https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1800&q=80') center/cover;
+}
+.stat { border-left: 3px solid var(--ld-purple); }
+.badge-soft { background: rgba(124, 58, 237, .2); color: #ddd6fe; }

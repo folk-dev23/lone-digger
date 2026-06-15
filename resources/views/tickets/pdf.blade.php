@@ -1,0 +1,1 @@
+<!doctype html><html><body style="font-family: sans-serif"><h1>Lone Digger Ticket</h1><h2>{{ $ticket->booking->event->title }}</h2><p>{{ $ticket->ticket_code }}</p><img width="220" src="data:image/png;base64,{{ $ticket->qr_code }}"><p>{{ $ticket->booking->user->name }}</p></body></html>
