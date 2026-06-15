@@ -1,0 +1,9 @@
+/vendor
+/node_modules
+/.env
+/public/build
+/public/storage
+/storage/*.key
+/storage/app/public/event-covers
+/storage/app/public/payment-slips
+/storage/app/public/avatars
